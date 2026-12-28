@@ -1,14 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-labelledby="t d">
-<title id="t">MTamil45, Android developer</title><desc id="d">A sound wave flows into a phone and becomes lines of text.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 900" role="img" aria-labelledby="t d">
+<title id="t">MTamil45, Android developer</title><desc id="d">A sound wave flows into a phone and becomes lines of text. Below: Android with Java, Android SDK and Gradle. Speech with live audio and streaming speech-to-text. AI with Claude, OpenAI, Gemini and Groq. Testing with JUnit and on-device tests.</desc>
 <style>
 text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#fff}
 .b{transform-box:fill-box;transform-origin:center;animation:w 2.4s ease-in-out infinite alternate}
 @keyframes w{from{transform:scaleY(.55)}to{transform:scaleY(1)}}
 @media(prefers-reduced-motion:reduce){.b{animation:none}}
-</style>
-<defs><clipPath id="c"><rect width="1280" height="420" rx="28"/></clipPath>
+.k text{fill:#0b1026}.k .m{fill:#3a4468}</style>
+<defs><clipPath id="c"><rect width="1280" height="900" rx="28"/></clipPath><clipPath id="top"><rect width="1280" height="420"/></clipPath>
 <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1240e0"/><stop offset="1" stop-color="#0a2bb0"/></linearGradient></defs>
 <g clip-path="url(#c)">
+<g clip-path="url(#top)">
 <rect width="1280" height="420" fill="url(#g)"/>
 <circle cx="1060" cy="250" r="290" fill="#2c5bff"/><circle cx="1060" cy="250" r="205" fill="#4a75ff"/>
 <rect class="b" style="animation-delay:0s" x="622" y="197" width="9" height="26" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-0.17s" x="639" y="183" width="9" height="54" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-0.34s" x="656" y="164" width="9" height="92" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-0.51s" x="673" y="186" width="9" height="48" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-0.68s" x="690" y="150" width="9" height="120" rx="4.5" fill="#ff6b4a"/><rect class="b" style="animation-delay:-0.85s" x="707" y="122" width="9" height="176" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-1.02s" x="724" y="158" width="9" height="104" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-1.19s" x="741" y="178" width="9" height="64" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-1.36s" x="758" y="136" width="9" height="148" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-1.53s" x="775" y="105" width="9" height="210" rx="4.5" fill="#ff6b4a"/><rect class="b" style="animation-delay:-1.7s" x="792" y="144" width="9" height="132" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-1.87s" x="809" y="171" width="9" height="78" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-2.04s" x="826" y="127" width="9" height="166" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-2.21s" x="843" y="162" width="9" height="96" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-2.38s" x="860" y="188" width="9" height="44" rx="4.5" fill="#ff6b4a"/><rect class="b" style="animation-delay:-2.55s" x="877" y="154" width="9" height="112" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-2.72s" x="894" y="181" width="9" height="58" rx="4.5" fill="#fff"/><rect class="b" style="animation-delay:-2.89s" x="911" y="195" width="9" height="30" rx="4.5" fill="#fff"/>
@@ -27,4 +28,11 @@ text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#fff}
 <text x="64" y="206" font-size="104" font-weight="700" letter-spacing="-3">MTamil45</text>
 <text x="70" y="272" font-size="40" font-weight="500">Android apps that listen</text>
 <text x="70" y="322" font-size="40" font-weight="500">and help you reply</text>
+</g>
+<g class="k"><rect y="420" width="1280" height="480" fill="#f5f7ff"/>
+<text x="64" y="502" font-size="42" font-weight="700" letter-spacing="-.5">Native Android apps, with live speech and AI</text>
+<g transform="translate(64 580)"><rect width="72" height="72" rx="18" fill="#1240e0"/><rect x="20" y="10" width="32" height="52" rx="7" fill="none" stroke="#fff" stroke-width="5"/><path d="M31 52h10" stroke="#fff" stroke-width="4" stroke-linecap="round"/><text x="100" y="30" font-size="40" font-weight="700">Android</text><text class="m" x="100" y="72" font-size="33">Java, Android SDK,</text><text class="m" x="100" y="112" font-size="33">Gradle</text></g>
+<g transform="translate(680 580)"><rect width="72" height="72" rx="18" fill="#1240e0"/><path d="M14 29v14M25 20v32M36 11v50M47 22v28M58 30v12" stroke="#fff" stroke-width="6" stroke-linecap="round"/><text x="100" y="30" font-size="40" font-weight="700">Speech</text><text class="m" x="100" y="72" font-size="33">Live audio, streaming</text><text class="m" x="100" y="112" font-size="33">speech-to-text</text></g>
+<g transform="translate(64 740)"><rect width="72" height="72" rx="18" fill="#ff6b4a"/><path d="M14 16h44a5 5 0 0 1 5 5v24a5 5 0 0 1-5 5H36L23 61V50h-9a5 5 0 0 1-5-5V21a5 5 0 0 1 5-5z" fill="#fff"/><path d="M20 28h32M20 38h20" stroke="#ff6b4a" stroke-width="5" stroke-linecap="round"/><text x="100" y="30" font-size="40" font-weight="700">AI</text><text class="m" x="100" y="72" font-size="33">Claude, OpenAI,</text><text class="m" x="100" y="112" font-size="33">Gemini, Groq</text></g>
+<g transform="translate(680 740)"><rect width="72" height="72" rx="18" fill="#1240e0"/><path d="M17 37l13 13 26-29" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="100" y="30" font-size="40" font-weight="700">Testing</text><text class="m" x="100" y="72" font-size="33">JUnit,</text><text class="m" x="100" y="112" font-size="33">on-device tests</text></g></g>
 </g></svg>
